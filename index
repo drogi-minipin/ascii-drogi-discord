@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    html, body, iframe {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      overflow: hidden;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+  <iframe src="/drogi"></iframe>
+
+  <script type="module">
+    import { DiscordSDK } from "https://esm.sh";
+    const discordSdk = new DiscordSDK("1578775960092807270");
+    await discordSdk.ready();
+  </script>
+</body>
+</html>
